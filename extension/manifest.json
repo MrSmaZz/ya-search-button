@@ -1,0 +1,18 @@
+{
+  "manifest_version": 3,
+  "name": "Поиск в Яндексе из Google",
+  "version": "1.2",
+  "description": "Добавляет кнопку рядом с поиском Google — открывает тот же запрос в Яндексе",
+  "content_scripts": [
+    {
+      "matches": [
+        "https://www.google.com/*",
+        "https://www.google.ru/*",
+        "https://google.com/*",
+        "https://google.ru/*"
+      ],
+      "js": ["search.js"],
+      "run_at": "document_idle"
+    }
+  ]
+}
