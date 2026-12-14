@@ -2,7 +2,7 @@
 
 [English version below](#english-version)
 
-Лёгкое расширение для браузеров на базе Chromium (Google Chrome, Microsoft Edge, Яндекс Браузер и др.), которое добавляет круглую кнопку с буквой **«Я»** справа от поисковой строки Google. По нажатию открывает текущий поисковый запрос в Яндексе в новой вкладке.
+Лёгкое расширение для браузеров на базе Chromium (Google Chrome, Microsoft Edge, Яндекс Браузер и др.), которое добавляет круглую кнопку с буквой **«Y»** справа от поисковой строки Google. По нажатию открывает текущий поисковый запрос в Яндексе в новой вкладке.
 
 ## Возможности
 
@@ -40,7 +40,7 @@ MIT License — свободное использование и модифик�
 <a id="english-version"></a>
 # Yandex Search Button for Google — English
 
-A lightweight Chromium browser extension (Google Chrome, Microsoft Edge, Brave, etc.) that places a circular **"Я"** button to the right of the Google search bar. Clicking it opens a new tab with the same query searched on Yandex.
+A lightweight Chromium browser extension (Google Chrome, Microsoft Edge, Brave, etc.) that places a circular **"Y"** button to the right of the Google search bar. Clicking it opens a new tab with the same query searched on Yandex.
 
 ## Features
 
