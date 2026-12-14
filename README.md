@@ -24,7 +24,7 @@
 ## Использование
 
 1. Откройте Google и введите любой поисковый запрос.
-2. Нажмите на красную круглую кнопку **«Я»** справа от строки поиска — откроется новая вкладка с результатами поиска в Яндексе по этому же запросу.
+2. Нажмите на красную круглую кнопку **«Y»** справа от строки поиска — откроется новая вкладка с результатами поиска в Яндексе по этому же запросу.
 
 ## Структура проекта
 
@@ -62,7 +62,7 @@ A lightweight Chromium browser extension (Google Chrome, Microsoft Edge, Brave, 
 ## Usage
 
 1. Go to Google and type your search query.
-2. Click the circular **"Я"** button next to the search bar to open the same search query on Yandex in a new tab.
+2. Click the circular **"Y"** button next to the search bar to open the same search query on Yandex in a new tab.
 
 ## Project Structure
 
