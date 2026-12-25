@@ -52,6 +52,8 @@
   // Разрешённые страницы: главная и классическая выдача с видимым блоком органики
   function isClassicSearchPage() {
     // Явно отсекаем ИИ-режим, даже если Google оставил #rso в скрытом виде
+	if (new URLSearchParams(location.search).has("vsrid")) return false;
+
     if (new URLSearchParams(location.search).get("udm") === "50") return false;
 
     if (location.pathname === "/" || location.pathname === "/webhp") return true;

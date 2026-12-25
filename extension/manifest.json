@@ -1,9 +1,34 @@
 {
   "manifest_version": 3,
   "name": "Поиск в Яндексе из Google",
-  "version": "1.2",
-  "description": "Добавляет кнопку рядом с поиском Google — открывает тот же запрос в Яндексе",
+  "version": "1.3",
+  "description": "Кнопка поиска в Яндексе рядом с Google и поиск по картинке через ПКМ.",
+  "permissions": [
+    "contextMenus",
+    "scripting"
+  ],
+  "host_permissions": [
+    "<all_urls>"
+  ],
+  "background": {
+    "service_worker": "background.js"
+  },
+  "icons": {
+    "16": "icon16.png",
+    "48": "icon48.png",
+    "128": "icon128.png"
+  },
   "content_scripts": [
+    {
+      "matches": [
+        "<all_urls>"
+      ],
+      "js": [
+        "tracker.js"
+      ],
+      "run_at": "document_start",
+      "all_frames": true
+    },
     {
       "matches": [
         "https://www.google.com/*",
@@ -11,7 +36,9 @@
         "https://google.com/*",
         "https://google.ru/*"
       ],
-      "js": ["search.js"],
+      "js": [
+        "search.js"
+      ],
       "run_at": "document_idle"
     }
   ]
